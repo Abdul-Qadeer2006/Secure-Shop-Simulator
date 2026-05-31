@@ -1,0 +1,8 @@
+Customer Qadeer15 22385072337
+Customer Qadeerdemo 123456
+Employee Qadeerdemo1 123456
+Admin Qadeerdemo2 123456
+Admin abdullah 789456
+Admin qadeer12 78945614
+Employee qadeer21 753951
+Customer 1 2
